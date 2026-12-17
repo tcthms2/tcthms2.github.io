@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a 30-second travel commercial for a college final presentation alongside a bibliography sourced from a Word document.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

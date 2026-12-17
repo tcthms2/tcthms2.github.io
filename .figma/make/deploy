@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+pnpm --dir TravelArizona run build
+figma make deploy --build-dir TravelArizona/dist
